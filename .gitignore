@@ -1,0 +1,103 @@
+
+# ==========================================
+# .NET / C#
+# ==========================================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Coverage
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# ASP.NET Core
+wwwroot/lib/
+appsettings.Development.json
+appsettings.*.Local.json
+
+# Publish
+publish/
+artifacts/
+*.publishsettings
+
+# User secrets
+secrets.json
+
+# ==========================================
+# Operating System
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+
+# ==========================================
+# Environment / credentials
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pfx
+*.p12
+*.key
+*.pem
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.cache
+*.pid
+*.seed
